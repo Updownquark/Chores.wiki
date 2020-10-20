@@ -9,6 +9,8 @@ So I came up with an idea for an app that would automatically assign chores to e
 The primary help was in separating responsibility so that if one child didn't do their work, the others didn't suffer, but it's also helped them take ownership of their chores and feel more in control of the assignments.  Instead of having to pull teeth in order to get the floor clean each day, we now have that, plus kids cleaning bathrooms, taking care of our chickens, mopping, etc.  I hope it can help you the same way!
 
 # Installation
+At the moment, my app is only available on a desktop, i.e. not a mobile phone.  One day I hope to publish at least an Android app, but for now you gotta actually open the laptop.
+
 1. Download Java (if you don't have it already or aren't sure).  Go to [www.java.com](www.java.com) and click "Download".  The web site will pick the installer you need.  Agree to the license and install it.
 2. Download the app.  Go to [the Releases page](https://www.github.com/Updownquark/Chores/releases) and download the latest.
 
