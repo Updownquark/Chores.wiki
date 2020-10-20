@@ -1,4 +1,12 @@
-Hey!  Glad you're here!  I made this app as a way to motivate my kids to help around the house more.  It's helped them take ownership of their chores and feel more in control of the assignments.  I hope it can help you the same way!
+Hey, friends with small-ish children!  I made an app!!
+
+I'm sure all your children just do their chores consistently without complaining or arguing, but I confess that mine didn't.  We didn't expect much of them--just to clean up around the house (all the mess being theirs).  They had to get their cleaning done before they watched their shows for the day.  But we had so much fighting!
+
+A lot of it stemmed from the fact that the older children were pretty good at cleaning, but the younger ones were much harder to motivate.  The older ones understandably felt they shouldn't have to do all the work, but had trouble getting the younger ones to do their share.
+
+So I came up with an idea for an app that would automatically assign chores to each kid based on their abilities and preferences and give some token reward for doing work.  This is the result.
+
+The primary help was in separating responsibility so that if one child didn't do their work, the others didn't suffer, but it's also helped them take ownership of their chores and feel more in control of the assignments.  Instead of having to pull teeth in order to get the floor clean each day, we now have that, plus kids cleaning bathrooms, taking care of our chickens, mopping, etc.  I hope it can help you the same way!
 
 # Installation
 1. Download Java (if you don't have it already or aren't sure).  Go to [www.java.com](www.java.com) and click "Download".  The web site will pick the installer you need.  Agree to the license and install it.
