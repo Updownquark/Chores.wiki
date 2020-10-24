@@ -62,16 +62,18 @@ After the Completion column is filled out, click "New Assignment".  The app will
 * create a new batch of assignments.
 
 # Points
-At the moment, there's no intrinsic meaning attached to points, but in addition to allowing the worker to receive fewer and easier assignments, the idea is that points can be more.  In my family, kids are allowed to redeem their excess points for money ($0.20 per point) or screen time (2 minutes per point).  Other ideas:
+Instead of allowing the worker to receive fewer and easier assignments, points can be redeemed for resources.  In the "Resources" tab, add resource types to redeem points for and their rate and unit.
+In my family, kids are allowed to redeem their excess points for money ($0.20 per point) or screen time (2 minutes per point).  Other ideas:
 * Candy (e.g. 3 skittles per point, or 10g Added Sugar if you want to be scientific)
 * Special trips (e.g. 50 points is worth a trip to Chuck-E-Cheese, 25 points is worth a one-on-one parent date at an ice cream shop)
 * Anything else you can think of.
 
-When points are redeemed (or awarded e.g. for good behavior), just change the number of Excess Points the worker has in the Workers tab
+To redeem points (or award them e.g. for good behavior), select the worker in the "Workers" tab and select the "Points" tab at the bottom.
+Select the resource to redeem points for and the number of points to redeem, and click "Redeem Points".
+
+The "Points" sub-tab also shows a full history of a worker's points--every time points are awarded or deducted, an entry is added to this table.  This provides more understanding about what the app is doing and verifies to the worker that their points are fully accounted for.  For example, if after an assignment a child objects, "WHAT!!! There's no way I only have 5 points left!!!" this tab can show them how their points have changed over time.
 
 # Down the pipe
-At the moment, Points are added and taken away willy nilly, which has been a problem.  Child A: "WHAT!!! There's no way I only have 5 points left!!!"  Accountability is an important feature I need to add--the ability to pull up a table of where a worker's points came from and where they went.
-
-It's also important to have history on who did what job last just for clarity.
+I want to add history on who did what job last just for clarity.
 
 Feel free to suggest other features on the [Issues](https://www.github.com/Updownquark/Chores/issues) page.
